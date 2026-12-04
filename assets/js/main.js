@@ -59,24 +59,4 @@
       }
     });
   });
-
-  // Visitor counter. Calls the busuanzi JSONP endpoint directly: its own loader script
-  // waits for a DOM-ready event that has already fired when it loads async, so it never
-  // filled the number in. The counter appears only once a count arrives.
-  var counter = document.querySelector('.visitor-count');
-  if (counter) {
-    var callback = 'busuanziCallback_' + Date.now();
-    var script = document.createElement('script');
-    window[callback] = function (data) {
-      if (data && data.site_uv) {
-        counter.querySelector('.visitor-uv').textContent = Number(data.site_uv).toLocaleString('en-GB');
-        counter.hidden = false;
-      }
-      delete window[callback];
-      script.remove();
-    };
-    script.src = 'https://busuanzi.ibruce.info/busuanzi?jsonpCallback=' + callback;
-    script.async = true;
-    document.body.appendChild(script);
-  }
 })();

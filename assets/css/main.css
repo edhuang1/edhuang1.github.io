@@ -395,16 +395,21 @@ video {
   border-top: 1px solid #f2f3f3;
 }
 
-/* ---------- Visitor counter (in the footer) ---------- */
+/* ---------- Hidden visitor counter (select text to reveal) ---------- */
 
 .visitor-count {
-  float: right;
-  margin-left: 1rem;
-  font-variant-numeric: tabular-nums;
+  position: fixed;
+  right: 0.6rem;
+  bottom: 0.4rem;
+  z-index: 10;
+  color: transparent;
+  font-size: 0.75rem;
 }
 
-.visitor-count[hidden] {
-  display: none;
+.visitor-count::selection,
+.visitor-count *::selection {
+  color: var(--text);
+  background: #d8e2f0;
 }
 
 /* ---------- Responsive ---------- */
