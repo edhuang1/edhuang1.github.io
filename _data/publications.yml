@@ -14,6 +14,21 @@
 
 # ---------------------------------------------------------------- Publications
 
+- title: "Nostos: Towards Place Permanence in Interactive World Generation"
+  authors: '<strong>Guoxi Huang</strong>'
+  venue: "arXiv preprint"
+  year: 2026
+  badge: "arXiv 2026"
+  image: /images/nostos.jpg
+  preprint: true
+  project: https://bincver.github.io/nostos/
+  paper: https://arxiv.org/abs/2612.04759
+  links:
+    - name: GitHub
+      url: https://github.com/BinCVER/nostos
+  bibtex: /bibtex/nostos.txt
+  summary: "Nostos uses past views to keep places consistent when users revisit them in an interactive generated world."
+
 - title: "Visual Generative AI for Extended Reality: A Survey"
   authors: '<strong>Guoxi Huang</strong>'
   venue: "Preprints.org preprint"

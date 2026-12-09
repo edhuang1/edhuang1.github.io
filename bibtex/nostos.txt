@@ -1,0 +1,6 @@
+@article{huang2026nostos,
+  title   = {Nostos: Towards Place Permanence in Interactive World Generation},
+  author  = {Huang, Guoxi},
+  journal = {arXiv preprint arXiv:2612.04759},
+  year    = {2026}
+}

@@ -1,4 +1,7 @@
 # News items, newest first. `text` may contain HTML.
+- date: "2026.12"
+  text: '<a href="https://bincver.github.io/nostos/"><strong>Nostos</strong></a>, a method for keeping revisited places consistent in interactive world generation, is now available on <a href="https://arxiv.org/abs/2612.04759">arXiv</a>.'
+
 - date: "2026.10"
   text: 'Our survey on <strong>Visual Generative AI for Extended Reality</strong> is available as a <a href="https://www.preprints.org/manuscript/202610.2630">preprint</a>, with an <a href="https://edhuang1.github.io/xr-survey/">interactive project page</a>.'
 
