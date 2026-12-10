@@ -20,6 +20,7 @@
   year: 2026
   badge: "arXiv 2026"
   image: /images/nostos.jpg
+  video: /images/nostos-preview.mp4
   preprint: true
   project: https://bincver.github.io/nostos/
   paper: https://arxiv.org/abs/2612.04759
